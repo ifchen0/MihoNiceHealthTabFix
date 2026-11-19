@@ -278,6 +278,9 @@ namespace NiceHealthTabPatch
             try
             {
                 SwapEarlessHead(pawn, humanlike, ref __state);
+                // The bone and organ views skip the outer body parts, head and hair included, so skip the tail too.
+                if (ctx.FilterMode == DollFilterMode.Bones || ctx.FilterMode == DollFilterMode.Organs)
+                    return;
                 TailInfo info = TailFor(pawn);
                 if (info == null)
                     return;

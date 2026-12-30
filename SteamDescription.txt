@@ -15,6 +15,7 @@ Small fixes for [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3328
 [*][b]Operations list:[/b] removes the duplicate surgeries that make the list jitter and show twice in the Add bill menu.
 [*][b]Missile turret:[/b] fixes [i]Exception registering Verse.Verb_Shoot ... An item with the same key has already been added[/i] on load.
 [*][b]Guided missiles:[/b] a missile that rolled a hit explodes on its target instead of short of it.
+[*][b]Weapon height:[/b] Miho draws the carried weapon of every pawn too high when it faces south or east, so it could show on top of tree canopies. It now stays at the pawn's height.
 [*][b]Permits:[/b] removes the [i]Permit choice ready[/i] alert that can never be cleared.
 [*][b]Quests:[/b] fixes hospitality quest text shown as [i]ERR:[/i] when a Miho Satrap is the asker. Quests made before the fix stay broken.
 [/list]

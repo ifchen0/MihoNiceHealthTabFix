@@ -21,6 +21,8 @@ Miho guided missiles (only when Miho is loaded): Miho's guided missiles have a 2
 
 Long range turret warning (any mod): Enemy AI marks the area around player turrets to avoid, using the turret range plus 4. For turrets with very long range, such as Miho's missile turret (range 200), that is beyond the largest circle the game has precomputed (radius about 80), so it logs "Not enough squares to get to radius 204" for each such turret whenever the area is rebuilt. Vanilla then uses the largest circle anyway; the same result is now returned without the error.
 
+Weapon height (only when Miho is loaded): Miho replaces the weapon drawing of every pawn, not only its own race, and raises a carried weapon by almost a whole layer when the pawn faces south or east. With mods that draw trees over pawns, the weapon could show on top of the canopy. The extra height is removed, and the heights set on Miho's own melee weapons are reduced.
+
 Miho permit choice (only when Miho is loaded): The top patron title awards one permit point, but Miho defines no permits, so the pawn shows "Permit choice ready" and a "Choose permit" button forever while the permit list stays empty. An XML patch sets that title's permit points to 0, only while no permit belongs to the Miho faction.
 
 Spending favor at favor traders (any mod): Vanilla always shows 0 favor on the colony side when a trader uses royal favor as currency, such as Miho's relic curators, so nothing they stock can be bought. The colony side now shows the negotiator's favor with the trader's faction, and purchases remove the cost from it. Buy prices in favor are rounded up to whole points. Choose the pawn holding the favor as the negotiator.
